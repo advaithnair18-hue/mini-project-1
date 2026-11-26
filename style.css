@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 10px 20px;
+}
+
+section, #courseList, #courseDetails {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  margin: 10px;
+}
+
+main {
+  display: flex;
+}
+
+#courseList {
+  flex: 1;
+  list-style: none;
+}
+
+#courseDetails {
+  flex: 1;
+  white-space: pre-line;
+}
+
+#errorMessage {
+  color: red;
+}
+
+label {
+  margin-left: 10px;
+}
+
+#courseList li {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+#courseList li:hover {
+  background: #e8f0fe;
+}
+
+#courseList li.selected {
+  background: #c8dafc;
+  font-weight: bold;
+}

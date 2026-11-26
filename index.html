@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Course Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Course Explorer</h1>
+    </header>
+    <section id="uploadSection">
+        <label for="fileInput">Load courses file:</label>
+        <input type="file" id="fileInput" accept=".json">
+        <p id="errorMessage"></p>
+    </section>
+
+    <section id="controls">
+        <label for="departmentFilter">Department:</label>
+        <select id="departmentFilter">
+            <option value="">All</option>
+        </select>
+
+        <label for="instructorFilter">Instructor:</label>
+        <select id="instructorFilter">
+            <option value="">All</option>
+        </select>
+
+        <label for="creditsFilter">Credits:</label>
+        <select id="creditsFilter">
+            <option value="">All</option>
+        </select>
+
+        <label for="levelFilter">Level:</label>
+        <select id="levelFilter">
+            <option value="">All</option>
+        </select>
+
+        <label for="sortSelect">Sort by:</label>
+        <select id="sortSelect">
+            <option value="">No sorting</option>
+            <option value="title">Title</option>
+            <option value="id">ID</option>
+            <option value="semester">Semester</option>
+        </select>
+    </section>
+
+    <main>
+        <ul id="courseList"></ul>
+        <div id="courseDetails">Click a course to see details.</div>
+    </main>
+</body>
+
+</html>
